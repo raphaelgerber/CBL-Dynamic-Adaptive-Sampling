@@ -1,0 +1,24 @@
+# Ignore all compiled binaries
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dll
+# Ignore build targets 
+src/coverage_analyzer
+cbl_dbg
+CBL/target/
+# Ignore all CSV and PNG files
+*.csv
+*.png
+*.fasta
+TODO
+*.py
+# Ignore directories
+data/
+results/
+insertionTesting/
+*~
+.vscode/
+.vcpkg/
